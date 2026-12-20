@@ -1,4 +1,10 @@
-# neko the shadow's personal stuff
+<div align="center">
+
+# 🐈‍⬛ neko the shadow's personal stuff
+
+**System Engineer in Osaka** 
+
+</div>
 
 ## Summary
 
